@@ -1,20 +1,32 @@
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\model\StatoVisita.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\cli\InitWizardCLI.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\model\ParametriSistema.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\Main.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\service\InitWizardService.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\core\Preconditions.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\cli\RegimeCLI.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\security\CredentialsStore.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\model\TipoVisita.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\persistence\FilePersistence.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\security\AuthService.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\model\Luogo.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\core\DomainException.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\service\RegimeService.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\cli\MainCLI.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\model\Volontario.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\security\PasswordHasher.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\model\DataStore.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\model\Visita.java
-C:\Code\Visual Studio\visite-cli\src\main\java\it\unibs\visite\service\ConfigService.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\security\CredentialsStore.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\cli\VolunteerCLI.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\persistence\FileAvailabilityRepository.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\core\Preconditions.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\service\ports\ConfigReadPort.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\cli\MainCLI.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\TipoVisita.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\VolunteerAvailability.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\DataStore.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\cli\GestioneGiorno16CLI.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\Luogo.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\persistence\FilePersistence.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\core\DomainException.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\service\PlannerService.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\persistence\AvailabilityRepository.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\cli\InitWizardCLI.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\cli\SeedDemo.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\Volontario.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\Visita.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\security\PasswordHasher.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\service\RegimeService.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\service\VolunteerService.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\service\InitWizardService.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\service\adapters\ConfigReadAdapter.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\StatoVisita.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\cli\RegimeCLI.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\Main.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\AppPhase.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\service\ConfigService.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\security\AuthService.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\model\ParametriSistema.java
+C:\Users\monta\OneDrive\Documenti\GitHub\visite-cli-v2\src\main\java\it\unibs\visite\cli\GiornoSediciCLI.java
